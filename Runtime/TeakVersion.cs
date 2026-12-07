@@ -5,7 +5,7 @@ public class TeakVersion
     {
         get
         {
-            return "4.3.17";
+            return "4.3.18.beta0";
         }
     }
 }

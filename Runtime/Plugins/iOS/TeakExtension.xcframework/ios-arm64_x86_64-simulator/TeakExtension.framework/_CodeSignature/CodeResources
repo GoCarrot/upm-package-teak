@@ -18,11 +18,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wPSuUJMGOJ2ZrLmHPE66qYapA5c=
+		s8PkhbameFbw9Hcev8N55KgqR3I=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		ecoCzmjTn5qd5S6ia4iUcZ7dxhA=
+		3whhmwBWQWYjcMfJLT9SmHMv6+g=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -33,10 +33,6 @@
 	<dict>
 		<key>Headers/TeakExtension.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			9QFpKpoWfd9F0PTufzMW7uId5wU=
-			</data>
 			<key>hash2</key>
 			<data>
 			PJqHTNIc1HWRiy4eFIp/Wc5WyNsjOtUF0PPTxg61dbY=
@@ -44,10 +40,6 @@
 		</dict>
 		<key>Headers/TeakNotificationServiceCore.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			5CVP8py0LZnyIJC/dqOG6iFXnXY=
-			</data>
 			<key>hash2</key>
 			<data>
 			ca4g/75Q97KmbZ9J5nPFBxmkjR1TS9PenxhQXW8DTXE=
@@ -55,10 +47,6 @@
 		</dict>
 		<key>Headers/TeakNotificationViewControllerCore.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			VCZA9pJ/hWomj+XdeeEd8A3jJl0=
-			</data>
 			<key>hash2</key>
 			<data>
 			14rNbB3Rb2j9RgAvCXm/b7JhC00BxVm0zqIZn1aIYcI=
@@ -66,21 +54,13 @@
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			ecoCzmjTn5qd5S6ia4iUcZ7dxhA=
-			</data>
 			<key>hash2</key>
 			<data>
-			8eiu5wFpix0AN30tHU1w3Am4c6FygGHEp5/VaKDYLjc=
+			YAHG+eQOlEaSfD7vffIaqQrN+2a2n2OfvkJKLO5ARvA=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			eOI/Xa0Z2arP8p1AYRKzh9pocAo=
-			</data>
 			<key>hash2</key>
 			<data>
 			9i8YBllGz3y8riUyASB0uVKra9hO48cSaS81XEUwA6Y=

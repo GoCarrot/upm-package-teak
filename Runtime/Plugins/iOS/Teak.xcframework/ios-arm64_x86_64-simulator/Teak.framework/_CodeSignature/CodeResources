@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/Teak.h</key>
 		<data>
-		TTvgBsAhfHBsM4bqAnAkW0erW1M=
+		R/GCzkcdHzbMmkkzGKENwhLaO7U=
 		</data>
 		<key>Headers/TeakLink.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/TeakNotification.h</key>
 		<data>
-		d0Ou6Lb1N/RTz9ZDIiqmK1n5uVg=
+		NScE4ai2i4DcQ5YGr+yhmpFOXnM=
 		</data>
 		<key>Headers/TeakOperation.h</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Headers/TeakSceneHooks.h</key>
 		<data>
-		UZaDgYdpA8iOtj/TvdvMOopgZNU=
+		L5rliLazlRBM94ylJCGF+eL5eJ8=
 		</data>
 		<key>Headers/TeakUserConfiguration.h</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		hTt1r8sdjg9Ylx59rWBsfR/IAlE=
+		KcqyOukcjAiyRoOhrwIhzuPYUoE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		P96R8w83tLxZlhzEkPwXaP04crU=
+		76aqIsRfoPwsBQpFYJM0wJ/0AdM=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -49,21 +49,13 @@
 	<dict>
 		<key>Headers/Teak.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			TTvgBsAhfHBsM4bqAnAkW0erW1M=
-			</data>
 			<key>hash2</key>
 			<data>
-			NF0vjQpgGqK+Un90oSATcCLSyjtTO5OgQRhha1xd4s8=
+			mOx447NQGC3nfSz5FjShuQO31ers8Kr5jMMVxK/XcIc=
 			</data>
 		</dict>
 		<key>Headers/TeakLink.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			tk4gcziWgk82EHR8KrriISzn4UU=
-			</data>
 			<key>hash2</key>
 			<data>
 			RE0MajvnHo0ul1N/ZbQPY9C8xh0Qg99X6yZasqBsgCE=
@@ -71,21 +63,13 @@
 		</dict>
 		<key>Headers/TeakNotification.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			d0Ou6Lb1N/RTz9ZDIiqmK1n5uVg=
-			</data>
 			<key>hash2</key>
 			<data>
-			F4oinPt8On/Rinn2MEknrP/JxrC7YPjt5AnJ/kwsrlA=
+			ShGXSNK+yJKxgC/0NW94h5FQUV432TYwLwt0R979R9k=
 			</data>
 		</dict>
 		<key>Headers/TeakOperation.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			Q1YC4As8BmhyQA0wUzg7q8cLcoo=
-			</data>
 			<key>hash2</key>
 			<data>
 			rVZzDLLtX/XIUCQzxCxaycRoiosXbU2uQykooz/CQ3Q=
@@ -93,10 +77,6 @@
 		</dict>
 		<key>Headers/TeakReward.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			p7yRoJ6DQyzsBuW5nYniSspUSpE=
-			</data>
 			<key>hash2</key>
 			<data>
 			O77NqtS7Gv1fjSWsHryq7R3beeeEeQ1zVldNYtbG0jQ=
@@ -104,21 +84,13 @@
 		</dict>
 		<key>Headers/TeakSceneHooks.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			UZaDgYdpA8iOtj/TvdvMOopgZNU=
-			</data>
 			<key>hash2</key>
 			<data>
-			WR+gP0+QTRj3totq3zFd0PYjkMBLcmNWdjY8WlJr7Sw=
+			DSdCW9R2vItRQvg3NtKyeu3NoOMmiRk1F2oXgVYLjTw=
 			</data>
 		</dict>
 		<key>Headers/TeakUserConfiguration.h</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			FdUrnwqM9eRmij0Fw72WO58ixGs=
-			</data>
 			<key>hash2</key>
 			<data>
 			cn+CWXU/aqHsiKSYIhhMWDNkKrkUnQ/cAjjkJOy2H4s=
@@ -126,21 +98,13 @@
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			P96R8w83tLxZlhzEkPwXaP04crU=
-			</data>
 			<key>hash2</key>
 			<data>
-			GWvfZtDUzOilU9pEEX+QFdbOUveyvGwdXgxuqETZIsw=
+			xo86e4GYGOFXMe5L7KpGCpmw5pQuZN9yRuL223haBog=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
 		<dict>
-			<key>hash</key>
-			<data>
-			1lixDD6gjB5oXtd9V5R6sxGs2zg=
-			</data>
 			<key>hash2</key>
 			<data>
 			EmOTExTyMEnTP0nzY5glca1SzHTpDIqaeL1XOR3rZjY=

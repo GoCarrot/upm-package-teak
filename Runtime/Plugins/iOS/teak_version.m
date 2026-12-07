@@ -1,1 +1,1 @@
-NSString* TeakUnitySDKVersion = @"4.3.17";
+NSString* TeakUnitySDKVersion = @"4.3.18.beta0";
